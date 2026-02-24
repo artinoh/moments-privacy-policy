@@ -1,10 +1,10 @@
-# Moments Privacy Policy
+# Moments Public Pages
 
-This repository hosts the public privacy policy for the Moments iOS app.
+This public repo hosts pages for the Moments iOS app.
 
-- Privacy policy (Markdown): [PRIVACY_POLICY.md](./PRIVACY_POLICY.md)
-- Privacy policy (Web page): [privacy-policy.html](./privacy-policy.html)
+- Privacy Policy: https://artinoh.github.io/moments-privacy-policy/privacy-policy.html
+- Support: https://artinoh.github.io/moments-privacy-policy/support.html
+- Marketing: https://artinoh.github.io/moments-privacy-policy/marketing.html
 
-Use this URL in App Store Connect:
-
-`https://github.com/artinoh/moments-privacy-policy/blob/main/PRIVACY_POLICY.md`
+If needed, enable GitHub Pages in this repo:
+`Settings -> Pages -> Deploy from branch -> main /(root)`
